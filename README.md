@@ -24,10 +24,10 @@
 ---
 
 ## Link Aplikasi Streamlit yang Aktif
-(https://github.com/Rina070707/UAS_DATA-MING_KHAIRINA)
+https://uasdata-mingkhairina.streamlit.app/
 
 ## Link GitHub Repository
-(https://github.com/Rina070707/UAS_DATA-MING_KHAIRINA)
+https://github.com/Rina070707/UAS_DATA-MING_KHAIRINA
 
 ---
 
